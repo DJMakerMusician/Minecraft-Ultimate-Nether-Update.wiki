@@ -1,0 +1,2 @@
+Like most of the Minecraft mods, this one requires a modloader. In this case, we used Forge.
+To install, download the .jar file and move it to the `mods` folder (In case you cannot see it, make sure you have Forge installed). You will need Forge for Minecraft version 1.16.5. With Forge installed and mod placed in the `mods` folder, you can run your Minecraft 1.16.5 Forge Instance. If the game with Forge 1.16.5 is already running, close it and reopen.
